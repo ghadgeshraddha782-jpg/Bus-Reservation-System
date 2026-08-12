@@ -1,0 +1,43 @@
+# Java compiled files
+*.class
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Build output
+build/
+dist/
+out/
+target/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment / secrets
+.env
+*.env
+config.properties
+application.properties
+
+# Local database dumps containing real data
+*.dump
+*.bak
+
+# Java generated files
+hs_err_pid*
